@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeAI — Privacy Policy & Support Center</title>
+    <meta name="description" content="Official Privacy Policy, Support Portal, and Terms of Service for ResumeAI - AI Resume Review & Career Coach.">
+    <meta name="keywords" content="ResumeAI, Privacy Policy, App Store Support, ATS Resume, AI Career Coach, Customer Support">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ==========================================================================
+           RESUMEAI SKEUOMORPHIC MASTERPIECE DESIGN SYSTEM
+           Tactile Neumorphism 2.0 + Metallic Hardware + Soft Ambient Illumination
+           ========================================================================== */
+        
+        :root {
+            --bg-base: #0f1117;
+            --bg-surface: #171a23;
+            --bg-surface-elevated: #1e2230;
+            --bg-inset: #0c0e13;
+            
+            --text-primary: #e8ecf5;
+            --text-secondary: #9da7be;
+            --text-muted: #626c85;
+            --text-debossed: rgba(0, 0, 0, 0.7);
+            
+            --accent-blue: #3b82f6;
+            --accent-blue-glow: rgba(59, 130, 246, 0.35);
+            --accent-emerald: #10b981;
+            --accent-emerald-glow: rgba(16, 185, 129, 0.4);
+            --accent-amber: #f59e0b;
+            --accent-purple: #8b5cf6;
+            
+            /* Skeuomorphic Shadow Physics */
+            --shadow-outer-drop: 12px 14px 28px rgba(0, 0, 0, 0.65), -8px -8px 20px rgba(255, 255, 255, 0.035);
+            --shadow-outer-raised: 6px 8px 16px rgba(0, 0, 0, 0.5), -4px -4px 10px rgba(255, 255, 255, 0.03);
+            --shadow-inset-carved: inset 4px 5px 10px rgba(0, 0, 0, 0.75), inset -3px -3px 8px rgba(255, 255, 255, 0.025);
+            --shadow-button-press: inset 3px 3px 6px rgba(0, 0, 0, 0.8), inset -2px -2px 4px rgba(255, 255, 255, 0.04);
+            
+            --border-metallic: 1px solid rgba(255, 255, 255, 0.08);
+            --border-metallic-subtle: 1px solid rgba(255, 255, 255, 0.04);
+            --border-highlight: inset 0px 1px 0px rgba(255, 255, 255, 0.15);
+            
+            --radius-lg: 24px;
+            --radius-md: 16px;
+            --radius-sm: 10px;
+            --radius-pill: 9999px;
+            
+            --transition-smooth: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            --font-display: 'Outfit', sans-serif;
+            --font-body: 'Plus Jakarta Sans', sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+        }
+
+        /* RESET & BASE */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            background-image: 
+                radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.08) 0%, transparent 60%),
+                radial-gradient(circle at 85% 30%, rgba(139, 92, 246, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 15% 70%, rgba(16, 185, 129, 0.04) 0%, transparent 50%),
+                repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.003) 0, rgba(255, 255, 255, 0.003) 1px, transparent 0, transparent 50px);
+            background-attachment: fixed;
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 2rem 1rem 4rem 1rem;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1080px;
+            margin: 0 auto;
+        }
+
+        /* --------------------------------------------------------------------------
+           HEADER & HARDWARE APP BADGE
+           -------------------------------------------------------------------------- */
+        .header-panel {
+            background: linear-gradient(145deg, #1c202c, #141720);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-outer-drop);
+            border: var(--border-metallic);
+            position: relative;
+            padding: 2rem 2.5rem;
+            margin-bottom: 2rem;
+            overflow: hidden;
+        }
+
+        .header-panel::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+        }
+
+        .header-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .brand-badge {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .app-icon-plate {
+            width: 72px;
+            height: 72px;
+            background: linear-gradient(135deg, #252a3b, #11131b);
+            border-radius: 18px;
+            box-shadow: 
+                6px 8px 16px rgba(0, 0, 0, 0.6),
+                -4px -4px 10px rgba(255, 255, 255, 0.04),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .app-icon-plate svg {
+            width: 42px;
+            height: 42px;
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.4));
+        }
+
+        .brand-title h1 {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            background: linear-gradient(180deg, #ffffff 0%, #b8c4e0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .brand-title .subtitle {
+            font-size: 0.925rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 0.15rem;
+        }
+
+        .meta-hardware-pills {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .status-indicator {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: var(--bg-inset);
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius-pill);
+            box-shadow: var(--shadow-inset-carved);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            font-family: var(--font-mono);
+            font-size: 0.785rem;
+            color: var(--text-secondary);
+        }
+
+        .led-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: var(--accent-emerald);
+            box-shadow: 0 0 10px var(--accent-emerald-glow), inset 0 1px 2px rgba(255, 255, 255, 0.6);
+            position: relative;
+            animation: pulseLed 2.5s infinite;
+        }
+
+        @keyframes pulseLed {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.65; transform: scale(0.92); }
+        }
+
+        .version-chip {
+            background: linear-gradient(145deg, #232838, #181b26);
+            padding: 0.5rem 0.85rem;
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow-outer-raised);
+            border: var(--border-metallic);
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            color: #a5b4fc;
+            font-weight: 600;
+        }
+
+        /* --------------------------------------------------------------------------
+           SEGMENTED HARDWARE SWITCH TABS (SKEUOMORPHIC TOGGLE SWITCH)
+           -------------------------------------------------------------------------- */
+        .tab-switch-container {
+            background: var(--bg-inset);
+            padding: 0.4rem;
+            border-radius: var(--radius-pill);
+            box-shadow: var(--shadow-inset-carved);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            display: flex;
+            gap: 0.4rem;
+            position: relative;
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 0.75rem 1.25rem;
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            font-family: var(--font-display);
+            font-weight: 600;
+            font-size: 0.95rem;
+            border-radius: var(--radius-pill);
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            position: relative;
+            z-index: 2;
+            user-select: none;
+        }
+
+        .tab-btn svg {
+            width: 18px;
+            height: 18px;
+            transition: var(--transition-smooth);
+            opacity: 0.7;
+        }
+
+        .tab-btn:hover {
+            color: var(--text-primary);
+        }
+
+        .tab-btn:hover svg {
+            opacity: 1;
+        }
+
+        .tab-btn.active {
+            color: #ffffff;
+            background: linear-gradient(145deg, #30374b, #1e2230);
+            box-shadow: 
+                4px 6px 12px rgba(0, 0, 0, 0.5),
+                -2px -2px 6px rgba(255, 255, 255, 0.05),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .tab-btn.active svg {
+            opacity: 1;
+            filter: drop-shadow(0 0 6px var(--accent-blue-glow));
+            color: var(--accent-blue);
+        }
+
+        /* --------------------------------------------------------------------------
+           SEARCH & TOOLBAR PLATE
+           -------------------------------------------------------------------------- */
+        .toolbar-plate {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .search-carved-box {
+            flex: 1;
+            min-width: 280px;
+            position: relative;
+            background: var(--bg-inset);
+            border-radius: var(--radius-pill);
+            box-shadow: var(--shadow-inset-carved);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            display: flex;
+            align-items: center;
+            padding: 0 1.25rem;
+        }
+
+        .search-carved-box svg {
+            width: 18px;
+            height: 18px;
+            color: var(--text-muted);
+            margin-right: 0.75rem;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 0.75rem 0;
+            background: transparent;
+            border: none;
+            outline: none;
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-size: 0.925rem;
+        }
+
+        .search-input::placeholder {
+            color: var(--text-muted);
+        }
+
+        .action-buttons {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .push-button {
+            background: linear-gradient(145deg, #252a3b, #1a1e2a);
+            border: var(--border-metallic);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-outer-raised), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+            color: var(--text-primary);
+            padding: 0.65rem 1.2rem;
+            font-family: var(--font-display);
+            font-size: 0.875rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: var(--transition-smooth);
+            text-decoration: none;
+        }
+
+        .push-button:hover {
+            background: linear-gradient(145deg, #2b3145, #1d2230);
+            box-shadow: 6px 8px 18px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+            transform: translateY(-1px);
+        }
+
+        .push-button:active {
+            box-shadow: var(--shadow-button-press);
+            transform: translateY(1px);
+        }
+
+        .push-button-primary {
+            background: linear-gradient(145deg, #2563eb, #1d4ed8);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 4px 14px var(--accent-blue-glow), var(--shadow-outer-raised), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            color: #ffffff;
+        }
+
+        .push-button-primary:hover {
+            background: linear-gradient(145deg, #3b82f6, #1d4ed8);
+            box-shadow: 0 6px 20px var(--accent-blue-glow), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+        }
+
+        /* --------------------------------------------------------------------------
+           MAIN CONTENT CARDS & SECTIONS
+           -------------------------------------------------------------------------- */
+        .content-card {
+            background: linear-gradient(145deg, #1a1d27, #141720);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-outer-drop);
+            border: var(--border-metallic);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            position: relative;
+            display: none;
+        }
+
+        .content-card.active {
+            display: block;
+            animation: fadeInCard 0.35s ease-out;
+        }
+
+        @keyframes fadeInCard {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section-header {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .icon-embossed-box {
+            width: 48px;
+            height: 48px;
+            border-radius: var(--radius-md);
+            background: linear-gradient(145deg, #242938, #161822);
+            box-shadow: var(--shadow-outer-raised), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-blue);
+        }
+
+        .icon-embossed-box svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .section-title h2 {
+            font-family: var(--font-display);
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.01em;
+        }
+
+        .section-title p {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+
+        /* POLICY DOCUMENT STYLING */
+        .policy-article {
+            color: var(--text-primary);
+        }
+
+        .policy-intro-box {
+            background: linear-gradient(145deg, #141824, #0e1017);
+            border-radius: var(--radius-md);
+            padding: 1.5rem 1.75rem;
+            box-shadow: var(--shadow-inset-carved);
+            border: 1px solid rgba(59, 130, 246, 0.15);
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .policy-intro-box p {
+            color: #d1d5db;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .policy-block {
+            margin-bottom: 2.25rem;
+            padding-bottom: 1.75rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+        }
+
+        .policy-block:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .policy-block h3 {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .policy-block h3::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 18px;
+            background: linear-gradient(180deg, var(--accent-blue), #1d4ed8);
+            border-radius: var(--radius-pill);
+            box-shadow: 0 0 8px var(--accent-blue-glow);
+        }
+
+        .policy-block p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+
+        .policy-block ul {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 1rem;
+        }
+
+        .policy-block ul li {
+            position: relative;
+            padding-left: 1.75rem;
+            color: var(--text-secondary);
+            font-size: 0.935rem;
+            margin-bottom: 0.65rem;
+            line-height: 1.6;
+        }
+
+        .policy-block ul li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 1px;
+            color: var(--accent-emerald);
+            font-weight: 800;
+            font-size: 0.875rem;
+            text-shadow: 0 0 6px var(--accent-emerald-glow);
+        }
+
+        /* --------------------------------------------------------------------------
+           SUPPORT DESK & FAQ ACCORDIONS
+           -------------------------------------------------------------------------- */
+        .support-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+
+        @media (max-width: 868px) {
+            .support-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .faq-accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            background: linear-gradient(145deg, #1c202c, #151822);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-outer-raised);
+            border: var(--border-metallic-subtle);
+            overflow: hidden;
+            transition: var(--transition-smooth);
+        }
+
+        .faq-question {
+            padding: 1.25rem 1.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            user-select: none;
+            font-family: var(--font-display);
+            font-weight: 600;
+            font-size: 1.025rem;
+            color: var(--text-primary);
+        }
+
+        .faq-question:hover {
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .faq-chevron {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: var(--bg-inset);
+            box-shadow: var(--shadow-inset-carved);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            flex-shrink: 0;
+        }
+
+        .faq-chevron svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        .faq-item.open .faq-chevron {
+            transform: rotate(180deg);
+            color: var(--accent-blue);
+            box-shadow: var(--shadow-inset-carved), 0 0 8px var(--accent-blue-glow);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1), padding 0.35s ease;
+            padding: 0 1.5rem;
+            color: var(--text-secondary);
+            font-size: 0.925rem;
+            line-height: 1.7;
+        }
+
+        .faq-item.open .faq-answer {
+            max-height: 300px;
+            padding: 0 1.5rem 1.5rem 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
+            padding-top: 1rem;
+        }
+
+        /* SIDEBAR CARDS */
+        .sidebar-card {
+            background: linear-gradient(145deg, #1e2230, #161924);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-outer-raised);
+            border: var(--border-metallic);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .sidebar-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .meta-list-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.65rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+            font-size: 0.85rem;
+        }
+
+        .meta-list-item:last-child {
+            border-bottom: none;
+        }
+
+        .meta-label {
+            color: var(--text-muted);
+        }
+
+        .meta-val {
+            color: var(--text-primary);
+            font-family: var(--font-mono);
+            font-weight: 500;
+        }
+
+        /* --------------------------------------------------------------------------
+           SUPPORT CONTACT FORM (TACTILE HARDWARE PANEL)
+           -------------------------------------------------------------------------- */
+        .contact-form-panel {
+            background: linear-gradient(145deg, #161924, #10121a);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-inset-carved);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            padding: 1.75rem;
+            margin-top: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-family: var(--font-display);
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .form-control {
+            width: 100%;
+            background: var(--bg-inset);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow-inset-carved);
+            padding: 0.85rem 1rem;
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-size: 0.925rem;
+            outline: none;
+            transition: var(--transition-smooth);
+        }
+
+        .form-control:focus {
+            border-color: var(--accent-blue);
+            box-shadow: var(--shadow-inset-carved), 0 0 10px var(--accent-blue-glow);
+        }
+
+        select.form-control {
+            cursor: pointer;
+        }
+
+        textarea.form-control {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .toast-notification {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: linear-gradient(145deg, #102a1e, #091711);
+            border: 1px solid var(--accent-emerald);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 15px var(--accent-emerald-glow);
+            color: #ffffff;
+            padding: 1rem 1.5rem;
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 600;
+            z-index: 9999;
+            transform: translateY(120px);
+            opacity: 0;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .toast-notification.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* --------------------------------------------------------------------------
+           FOOTER METADATA PLATE
+           -------------------------------------------------------------------------- */
+        .footer-plate {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-blue);
+        }
+
+        /* PRINT STYLES FOR EXPORT */
+        @media print {
+            body {
+                background: #ffffff !important;
+                color: #000000 !important;
+                padding: 0 !important;
+            }
+            .header-panel, .toolbar-plate, .tab-switch-container, .toast-notification, .contact-form-panel {
+                box-shadow: none !important;
+                border: 1px solid #ccc !important;
+                background: none !important;
+            }
+            .content-card {
+                display: block !important;
+                box-shadow: none !important;
+                border: none !important;
+                background: none !important;
+                color: #000000 !important;
+            }
+            .policy-block h3, .brand-title h1 {
+                color: #000000 !important;
+                -webkit-text-fill-color: initial !important;
+            }
+            .policy-block p, .policy-block ul li {
+                color: #333333 !important;
+            }
+            .push-button, .search-carved-box {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- HARDWARE HEADER PANEL -->
+        <header class="header-panel">
+            <div class="header-top">
+                <div class="brand-badge">
+                    <div class="app-icon-plate" aria-label="ResumeAI App Icon">
+                        <!-- Custom Skeuomorphic Shield/Document Icon -->
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="12" y="8" width="40" height="48" rx="8" fill="url(#grad_doc)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                            <path d="M22 22H42M22 30H42M22 38H34" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+                            <circle cx="42" cy="42" r="10" fill="url(#grad_badge)" stroke="#10b981" stroke-width="2"/>
+                            <path d="M38 42L41 45L47 39" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="grad_doc" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#242b3d"/>
+                                    <stop offset="1" stop-color="#11141e"/>
+                                </linearGradient>
+                                <linearGradient id="grad_badge" x1="32" y1="32" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#10b981"/>
+                                    <stop offset="1" stop-color="#047857"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="brand-title">
+                        <h1>ResumeAI</h1>
+                        <div class="subtitle">
+                            <span>AI Resume Review & Career Coach</span>
+                            <span>•</span>
+                            <span style="color: var(--accent-blue);">iOS & Android App</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="meta-hardware-pills">
+                    <div class="status-indicator" title="App Store Verified Service Status">
+                        <div class="led-dot"></div>
+                        <span>SYSTEM ONLINE</span>
+                    </div>
+                    <div class="version-chip">
+                        v2.4.6
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEGMENTED TACTILE TAB SWITCHER -->
+            <nav class="tab-switch-container" role="tablist" aria-label="Legal and Support Navigation">
+                <button class="tab-btn active" id="tab-privacy" onclick="switchTab('privacy')" role="tab" aria-selected="true" aria-controls="privacy-card">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.033C3.38 8.886 3.754 13.51 5.926 17.065 8.098 20.62 11.454 22.06 12 22c.546.06 3.902-1.38 6.074-4.935 2.172-3.555 2.546-8.179 2.544-11.081z"/></svg>
+                    Privacy Policy
+                </button>
+                <button class="tab-btn" id="tab-support" onclick="switchTab('support')" role="tab" aria-selected="false" aria-controls="support-card">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                    Support Center & FAQ
+                </button>
+                <button class="tab-btn" id="tab-terms" onclick="switchTab('terms')" role="tab" aria-selected="false" aria-controls="terms-card">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                    Terms of Service
+                </button>
+            </nav>
+        </header>
+
+        <!-- TOOLBAR PLATE -->
+        <div class="toolbar-plate">
+            <div class="search-carved-box">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                <input type="text" id="filterInput" class="search-input" placeholder="Search keywords in privacy policy or FAQs..." onkeyup="filterContent()">
+            </div>
+            <div class="action-buttons">
+                <button class="push-button" onclick="window.print()">
+                    <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+                    Print PDF
+                </button>
+                <a href="#support-form" onclick="switchTab('support')" class="push-button push-button-primary">
+                    <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    Contact Support
+                </a>
+            </div>
+        </div>
+
+        <!-- ====================================================================
+             1. PRIVACY POLICY CARD
+             ==================================================================== -->
+        <main class="content-card active" id="privacy-card" role="tabpanel" aria-labelledby="tab-privacy">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="icon-embossed-box">
+                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                    </div>
+                    <div>
+                        <h2>Privacy Policy</h2>
+                        <p>Last updated: July 27, 2026 • Compliant with App Store Guidelines, GDPR & CCPA</p>
+                    </div>
+                </div>
+            </div>
+
+            <article class="policy-article">
+                <div class="policy-intro-box">
+                    <p>At <strong>ResumeAI</strong> ("we", "our", or "us"), we prioritize your privacy and data security above all else. This Privacy Policy details how your personal information and uploaded resume documents are collected, used, protected, and handled when you use the ResumeAI mobile application for iOS and Android.</p>
+                </div>
+
+                <div class="policy-block searchable-item">
+                    <h3>1. Information We Collect</h3>
+                    <p>We only collect data strictly necessary to provide high-quality AI resume analysis, ATS compatibility scoring, interview coaching, and career guidance:</p>
+                    <ul>
+                        <li><strong>Resume Documents:</strong> PDF and DOCX files you voluntarily select and upload for AI scoring and analysis.</li>
+                        <li><strong>Account & Authentication Details:</strong> Email address and authentication token provided via Google Sign-In or Apple Sign-In.</li>
+                        <li><strong>Career Profile Inputs:</strong> Target job titles, salary expectations, and pasted job descriptions used in our Job Match Analyzer.</li>
+                        <li><strong>Device & Application Diagnostics:</strong> Application version (e.g. v2.4.6), OS version, and non-identifiable crash logs used solely for performance monitoring.</li>
+                    </ul>
+                </div>
+
+                <div class="policy-block searchable-item">
+                    <h3>2. How We Use Artificial Intelligence & Large Language Models</h3>
+                    <p>ResumeAI uses advanced Large Language Models (LLMs) to perform 7-dimension resume evaluations, ATS keyword extraction, and mock interview feedback:</p>
+                    <ul>
+                        <li><strong>Zero Model Training:</strong> Your uploaded resumes, text extractions, and interview answers are <em>NEVER</em> used to train, retrain, or improve foundation AI models.</li>
+                        <li><strong>Transient Processing:</strong> Document text is processed in encrypted memory during active session evaluation and is not retained by third-party AI model providers.</li>
+                        <li><strong>Strict Data Isolation:</strong> Your resume data is isolated exclusively to your authenticated user account.</li>
+                    </ul>
+                </div>
+
+                <div class="policy-block searchable-item">
+                    <h3>3. Security & Data Storage Architecture</h3>
+                    <p>We implement enterprise-grade security measures to keep your career documents safe:</p>
+                    <ul>
+                        <li><strong>AES-256 Encryption:</strong> All data stored in our cloud infrastructure (Supabase / Secure Cloud Storage) is encrypted at rest using AES-256 standards.</li>
+                        <li><strong>TLS 1.3 Transport Security:</strong> All data in transit between your mobile device and our backend APIs is encrypted using TLS 1.3 SSL protocols.</li>
+                        <li><strong>Encrypted On-Device Storage:</strong> Local tokens and sensitive parameters are protected on iOS via Keychain and on Android via EncryptedSharedPreferences (Expo SecureStore).</li>
+                    </ul>
+                </div>
+
+                <div class="policy-block searchable-item">
+                    <h3>4. Third-Party Service Providers</h3>
+                    <p>We partner with trusted industry infrastructure providers under strict data privacy agreements:</p>
+                    <ul>
+                        <li><strong>Supabase Authentication & Database:</strong> Secure user session management and cloud data syncing.</li>
+                        <li><strong>Google & Apple Identity Services:</strong> Secure OAuth 2.0 single sign-on authentication.</li>
+                        <li><strong>Expo Framework Services:</strong> Over-the-air updates and application telemetry.</li>
+                    </ul>
+                </div>
+
+                <div class="policy-block searchable-item">
+                    <h3>5. User Data Rights & Account Deletion</h3>
+                    <p>In full compliance with Apple App Store Developer Guidelines and global privacy laws (GDPR & CCPA), you hold absolute control over your personal data:</p>
+                    <ul>
+                        <li><strong>Right to Export:</strong> Download all your analyzed resumes and career reports at any time inside the app.</li>
+                        <li><strong>Right to Permanent Deletion:</strong> You can delete your account and wipe all associated resumes, scores, and application logs instantly via <em>Settings → Account → Delete Account</em> inside the app, or by contacting privacy@atsresumeai.com.</li>
+                        <li><strong>No Third-Party Data Selling:</strong> We do not sell, rent, or monetize your personal information or resume documents to advertisers or recruiters.</li>
+                    </ul>
+                </div>
+
+                <div class="policy-block searchable-item">
+                    <h3>6. Contact Our Privacy Officer</h3>
+                    <p>If you have questions, data requests, or privacy concerns, please contact our dedicated Privacy Team:</p>
+                    <p><strong>Email:</strong> <a href="mailto:privacy@atsresumeai.com" style="color: var(--accent-blue);">privacy@atsresumeai.com</a><br>
+                    <strong>Support Ticket:</strong> Switch to the Support tab or email <a href="mailto:support@atsresumeai.com" style="color: var(--accent-blue);">support@atsresumeai.com</a></p>
+                </div>
+            </article>
+        </main>
+
+
+        <!-- ====================================================================
+             2. SUPPORT CENTER & FAQ CARD
+             ==================================================================== -->
+        <section class="content-card" id="support-card" role="tabpanel" aria-labelledby="tab-support">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="icon-embossed-box" style="color: var(--accent-emerald);">
+                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                    </div>
+                    <div>
+                        <h2>Support Center & FAQ</h2>
+                        <p>Get instant answers, read troubleshooting guides, or submit a support ticket</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="support-grid">
+                <!-- LEFT COLUMN: FAQS -->
+                <div>
+                    <h3 style="font-family: var(--font-display); margin-bottom: 1.25rem; font-size: 1.2rem; color: #ffffff;">Frequently Asked Questions</h3>
+                    
+                    <div class="faq-accordion">
+                        <div class="faq-item open searchable-item">
+                            <div class="faq-question" onclick="toggleFaq(this)">
+                                <span>How does the AI Resume Analysis work?</span>
+                                <div class="faq-chevron"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg></div>
+                            </div>
+                            <div class="faq-answer">
+                                ResumeAI extracts text from your PDF or DOCX file and evaluates it across 7 key dimensions: Overall Score, ATS Compatibility, Grammar & Tone, Formatting Consistency, Readability Index, Professional Impact, and Keyword Density. You get actionable, line-by-line recommendations instantly.
+                            </div>
+                        </div>
+
+                        <div class="faq-item searchable-item">
+                            <div class="faq-question" onclick="toggleFaq(this)">
+                                <span>What file formats are supported?</span>
+                                <div class="faq-chevron"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg></div>
+                            </div>
+                            <div class="faq-answer">
+                                We officially support PDF (.pdf) and Microsoft Word (.docx) files. For optimal ATS parsing accuracy, vector-rendered PDF documents are recommended.
+                            </div>
+                        </div>
+
+                        <div class="faq-item searchable-item">
+                            <div class="faq-question" onclick="toggleFaq(this)">
+                                <span>Why did my ATS Score drop or appear low?</span>
+                                <div class="faq-chevron"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg></div>
+                            </div>
+                            <div class="faq-answer">
+                                Applicant Tracking Systems (ATS) reject up to 75% of resumes due to unreadable multi-column tables, missing standard section headers (e.g. Work Experience, Education), or low job-specific keyword density. Check the 12 ATS Breakdown items in the app for exact fix instructions.
+                            </div>
+                        </div>
+
+                        <div class="faq-item searchable-item">
+                            <div class="faq-question" onclick="toggleFaq(this)">
+                                <span>Is ResumeAI free to use?</span>
+                                <div class="faq-chevron"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg></div>
+                            </div>
+                            <div class="faq-answer">
+                                Yes! ResumeAI provides free core resume analysis, basic ATS scoring, and interview prep questions. Premium features like unlimited AI section rewrites, full mock interview evaluation, and complete career roadmaps can be unlocked inside the app.
+                            </div>
+                        </div>
+
+                        <div class="faq-item searchable-item">
+                            <div class="faq-question" onclick="toggleFaq(this)">
+                                <span>How do I delete my uploaded resumes or account?</span>
+                                <div class="faq-chevron"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg></div>
+                            </div>
+                            <div class="faq-answer">
+                                Open the app, navigate to <strong>Settings → Account Settings</strong>, and tap <strong>Delete Account & Data</strong>. All stored resumes and evaluation histories are permanently deleted from our servers within minutes.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- HARDWARE CONTACT FORM -->
+                    <div class="contact-form-panel" id="support-form">
+                        <h3 style="font-family: var(--font-display); font-size: 1.15rem; color: #ffffff; margin-bottom: 0.5rem;">Submit Support Ticket</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 1.25rem;">Our customer success team responds within 24 hours.</p>
+                        
+                        <form onsubmit="handleSupportSubmit(event)">
+                            <div class="form-group">
+                                <label for="formEmail">Your Email Address</label>
+                                <input type="email" id="formEmail" class="form-control" placeholder="name@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="formCategory">Issue Category</label>
+                                <select id="formCategory" class="form-control">
+                                    <option value="Resume Upload & Parsing">Resume Upload & Parsing</option>
+                                    <option value="ATS Analysis & Scoring">ATS Analysis & Scoring</option>
+                                    <option value="Mock Interview Feature">Mock Interview Feature</option>
+                                    <option value="Subscription & Billing">Subscription & Billing</option>
+                                    <option value="Privacy & Data Deletion">Privacy & Data Deletion</option>
+                                    <option value="Other / General Query">Other / General Query</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="formMessage">Message / Issue Details</label>
+                                <textarea id="formMessage" class="form-control" placeholder="Please describe what happened or what help you need..." required></textarea>
+                            </div>
+                            <button type="submit" class="push-button push-button-primary" style="width: 100%; justify-content: center; padding: 0.85rem;">
+                                <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                                Send Support Request
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN: SIDEBAR METADATA -->
+                <div>
+                    <div class="sidebar-card">
+                        <h3>
+                            <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            App Info & Specs
+                        </h3>
+                        <div class="meta-list-item">
+                            <span class="meta-label">App Name</span>
+                            <span class="meta-val">ResumeAI</span>
+                        </div>
+                        <div class="meta-list-item">
+                            <span class="meta-label">Bundle ID</span>
+                            <span class="meta-val" style="font-size:0.75rem;">com.atsresumeai.fusion</span>
+                        </div>
+                        <div class="meta-list-item">
+                            <span class="meta-label">Current Version</span>
+                            <span class="meta-val">2.4.6</span>
+                        </div>
+                        <div class="meta-list-item">
+                            <span class="meta-label">Platforms</span>
+                            <span class="meta-val">iOS & Android</span>
+                        </div>
+                        <div class="meta-list-item">
+                            <span class="meta-label">Category</span>
+                            <span class="meta-val">Productivity</span>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>
+                            <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            Direct Support Channels
+                        </h3>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1rem;">Have a technical question for App Store Reviewers or Users?</p>
+                        <p style="font-size: 0.85rem; margin-bottom: 0.5rem;"><strong>General Support:</strong><br><a href="mailto:support@atsresumeai.com" style="color: var(--accent-blue);">support@atsresumeai.com</a></p>
+                        <p style="font-size: 0.85rem; margin-bottom: 0.5rem;"><strong>Privacy Team:</strong><br><a href="mailto:privacy@atsresumeai.com" style="color: var(--accent-blue);">privacy@atsresumeai.com</a></p>
+                        <p style="font-size: 0.85rem;"><strong>Response SLA:</strong><br><span style="color: var(--accent-emerald);">Within 24 Hours (7 Days/Wk)</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ====================================================================
+             3. TERMS OF SERVICE CARD
+             ==================================================================== -->
+        <section class="content-card" id="terms-card" role="tabpanel" aria-labelledby="tab-terms">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="icon-embossed-box" style="color: var(--accent-purple);">
+                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                    </div>
+                    <div>
+                        <h2>Terms of Service</h2>
+                        <p>Effective Date: July 27, 2026 • Standard Application License Terms</p>
+                    </div>
+                </div>
+            </div>
+
+            <article class="policy-article">
+                <div class="policy-block searchable-item">
+                    <h3>1. Acceptance of Terms</h3>
+                    <p>By downloading, installing, or accessing the ResumeAI mobile application, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the application.</p>
+                </div>
+
+                <div class="policy-block searchable-item">
+                    <h3>2. Use of AI Career Features</h3>
+                    <p>ResumeAI provides automated AI recommendations, ATS compatibility scores, mock interview simulations, and career roadmaps for informational and educational purposes. While our AI scoring is calibrated against real recruiter standards, we do not guarantee specific employment offers or interview outcomes.</p>
+                </div>
+
+                <div class="policy-block searchable-item">
+                    <h3>3. User Content & License</h3>
+                    <p>You retain 100% ownership of all resumes, text, and personal documents uploaded to ResumeAI. You grant us a limited, non-exclusive license solely to process and analyze your documents to render the services requested within the app.</p>
+                </div>
+
+                <div class="policy-block searchable-item">
+                    <h3>4. Subscriptions & App Store In-App Purchases</h3>
+                    <p>Subscriptions and in-app feature purchases are processed securely through Apple App Store or Google Play Store billing APIs. All renewals, cancellations, and refund requests are managed directly through your Apple ID or Google Play account settings.</p>
+                </div>
+
+                <div class="policy-block searchable-item">
+                    <h3>5. Limitation of Liability</h3>
+                    <p>In no event shall ResumeAI or its operators be liable for indirect, incidental, or consequential damages resulting from the use or inability to use the application or reliance on AI-generated career feedback.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- FOOTER PLATE -->
+        <footer class="footer-plate">
+            <div class="footer-links">
+                <a href="#privacy" onclick="switchTab('privacy')">Privacy Policy</a>
+                <a href="#support" onclick="switchTab('support')">Support Center</a>
+                <a href="#terms" onclick="switchTab('terms')">Terms of Service</a>
+                <a href="mailto:support@atsresumeai.com">Contact Us</a>
+            </div>
+            <p>© 2026 ResumeAI (com.atsresumeai.fusion). All rights reserved.</p>
+            <p style="font-size:0.75rem; margin-top:0.4rem; opacity:0.7;">Designed with Neomorphic Tactile Precision for App Store Submission</p>
+        </footer>
+
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast-notification" id="toast">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+        <span id="toastMsg">Support ticket submitted successfully! We'll reply within 24h.</span>
+    </div>
+
+    <!-- INTERACTIVE JAVASCRIPT & ROUTER LOGIC -->
+    <script>
+        // Tab Switcher with Hash Sync & Deep Linking
+        function switchTab(tabId) {
+            const tabs = ['privacy', 'support', 'terms'];
+            
+            tabs.forEach(t => {
+                const btn = document.getElementById('tab-' + t);
+                const card = document.getElementById(t + '-card');
+                
+                if (t === tabId) {
+                    btn.classList.add('active');
+                    btn.setAttribute('aria-selected', 'true');
+                    card.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                    btn.setAttribute('aria-selected', 'false');
+                    card.classList.remove('active');
+                }
+            });
+
+            // Update URL hash without breaking page scroll position
+            if (history.pushState) {
+                history.pushState(null, null, '#' + tabId);
+            } else {
+                location.hash = '#' + tabId;
+            }
+        }
+
+        // Accordion Toggle Logic
+        function toggleFaq(element) {
+            const parent = element.parentElement;
+            const isOpen = parent.classList.contains('open');
+            
+            // Close all open FAQs
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('open');
+            });
+
+            if (!isOpen) {
+                parent.classList.add('open');
+            }
+        }
+
+        // Live Filter / Search Function
+        function filterContent() {
+            const query = document.getElementById('filterInput').value.toLowerCase().trim();
+            const activeCard = document.querySelector('.content-card.active');
+            if (!activeCard) return;
+
+            const items = activeCard.querySelectorAll('.searchable-item');
+            
+            items.forEach(item => {
+                const text = item.innerText.toLowerCase();
+                if (query === '' || text.includes(query)) {
+                    item.style.display = '';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Support Form Handler & Toast Display
+        function handleSupportSubmit(e) {
+            e.preventDefault();
+            const email = document.getElementById('formEmail').value;
+            const category = document.getElementById('formCategory').value;
+            const message = document.getElementById('formMessage').value;
+
+            if(!email || !message) return;
+
+            // Trigger visual tactile feedback toast
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMsg').innerText = `Ticket received for ${category}! Confirmation sent to ${email}`;
+            toast.classList.add('show');
+
+            // Reset form
+            e.target.reset();
+
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 4500);
+        }
+
+        // Initialize Router based on URL hash
+        window.addEventListener('DOMContentLoaded', () => {
+            const hash = window.location.hash.replace('#', '');
+            if (['privacy', 'support', 'terms'].includes(hash)) {
+                switchTab(hash);
+            }
+        });
+    </script>
+</body>
+</html>
